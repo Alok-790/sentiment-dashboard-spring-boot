@@ -1,0 +1,13 @@
+package sentiment_analysis_using_springBoot.example.sentiment_dashboard;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SentimentDashboardApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
